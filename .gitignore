@@ -1,0 +1,24 @@
+# macOS / IDE state
+.DS_Store
+*.xojo_uistate
+.IJUtilities*.xojo_uistate
+
+# Build outputs & release binaries (managed via GitHub Releases)
+Builds - */
+IJUtilities_App
+IJUtilities_App.exe
+ijutilities_app_src/IJUtilities_App
+ijutilities_app_src/IJUtilities_App.exe
+dist/.win_stage/
+dist/.dmg_stage/
+dist/.IJUtilities_rw.dmg
+dist/*.exe
+dist/*.dmg
+dist/*.zip
+dist/*.tar.gz
+
+# Bundled third-party binaries & legacy site archives
+同梱/
+web/
+webold/
+説明/

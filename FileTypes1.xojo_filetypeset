@@ -1,0 +1,308 @@
+#tag FileTypeSet
+	#tag FileType
+		CodeName=TXTBASIC
+		DocIcon=IJUtilities2020ARM.xojo_resources;&h0
+		Extension=.TXT;.BAS;.txt;.bas
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=TXTBASIC
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=TXTHTML
+		Extension=.HTML;.html
+		Flags=&h2
+		MacCreator=
+		MacType=TEXT
+		Name=TXTHTML
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=JPEGTYPE
+		Extension=.JPG;.jpg
+		Flags=&h2
+		MacCreator=
+		MacType=JPEG
+		Name=JPEGTYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=PNGTYPE
+		Extension=.PNG;.png
+		Flags=&h2
+		MacCreator=
+		MacType=PNGf
+		Name=PNGTYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=TIFFTYPE
+		Extension=.TIF;.tif
+		Flags=&h2
+		MacCreator=
+		MacType=TIFF
+		Name=TIFFTYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=BinHex
+		Extension=.BIN;.HEX;.bin;.hex
+		Flags=&h11
+		MacCreator=
+		MacType=
+		Name=BinHex
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=CFILE
+		DocIcon=IJUtilities2020ARM.xojo_resources;&hC
+		Extension=.c
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=CFILE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=BFILE
+		Extension=.BAS;.BIN;.bas;.bin
+		Flags=&h11
+		MacCreator=
+		MacType=
+		Name=BFILE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=TFILE
+		Extension=.TXT;.txt
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=Text file
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=AFILE
+		Extension=.ias;.IAS
+		Flags=&h3
+		MacCreator=
+		MacType=TEXT
+		Name=AFILE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=MEMTYPE
+		Extension=.bin;.bas;.BIN;.BAS
+		Flags=&h11
+		MacCreator=
+		MacType=
+		Name=Memoy TYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=LFILE
+		Extension=.js;.JS
+		Flags=&h11
+		MacCreator=
+		MacType=
+		Name=LFILE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=BinFile
+		Extension=.bin;.BIN
+		Flags=&h0
+		MacCreator=
+		MacType=
+		Name=Bin file
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=ESPInstSet
+		Extension=.csv;.CSV
+		Flags=&h0
+		MacCreator=
+		MacType=
+		Name=ESP bin setting file
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=AnyType
+		Extension=
+		Flags=&h0
+		MacCreator=
+		MacType=
+		Name=AnyType
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=URLTYPE
+		Extension=.url
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=Url TYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=WEBLOCTYPE
+		Extension=.webloc
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=Webloc TYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=TEXTTYPE
+		Extension=.txt
+		Flags=&h2
+		MacCreator=
+		MacType=TEXT
+		Name=TEXTTYPE
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+	#tag FileType
+		CodeName=IJWEBTXTTYPE
+		Extension=.TXT;.txt
+		Flags=&h11
+		MacCreator=
+		MacType=TEXT
+		Name=IJWebText Type
+		UTI=
+		UTIConformsTo=,public.data
+		Description=
+		MimeType=
+		Imported=True
+		HandlerRank=&h9
+		UTIPhysicalType=public.data
+	#tag EndFileType
+
+#tag EndFileTypeSet
