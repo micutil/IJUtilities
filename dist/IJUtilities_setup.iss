@@ -38,7 +38,11 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 ; アプリ本体 (Program Files\IJUtilities)
 Source: "{#BuildDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "..\IJUtilities_App.exe"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\..\ichigojam-firm\LICENSE"; DestDir: "{app}"; DestName: "IchigoJam_LICENSE.txt"; Flags: ignoreversion; Check: FileExists('..\..\ichigojam-firm\LICENSE')
+#if FileExists("..\..\ichigojam-firm\LICENSE")
+Source: "..\..\ichigojam-firm\LICENSE"; DestDir: "{app}"; DestName: "IchigoJam_LICENSE.txt"; Flags: ignoreversion
+#elif FileExists("..\..\ichigojam-firm-main\LICENSE")
+Source: "..\..\ichigojam-firm-main\LICENSE"; DestDir: "{app}"; DestName: "IchigoJam_LICENSE.txt"; Flags: ignoreversion
+#endif
 Source: "..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
 Source: "..\THIRD-PARTY-NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
 ; 同梱ファイル群 (ドキュメント\IJUtilities)
