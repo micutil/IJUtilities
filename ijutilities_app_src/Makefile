@@ -27,5 +27,13 @@ $(WIN_TARGET): $(FIRM_DIR)/IchigoJam_BASIC/main.c src/config.h src/system.h src/
 	rm -f $(WIN_DST)
 	cp $(WIN_TARGET) $(WIN_DST)
 
+patch:
+	@if grep -q "IJ_DEBUG_HOOK" $(FIRM_DIR)/IchigoJam_BASIC/basic.h; then \
+		echo "IJ_DEBUG_HOOK is already applied in $(FIRM_DIR)"; \
+	else \
+		git -C $(FIRM_DIR) apply --ignore-space-change --ignore-whitespace "$(CURDIR)/patches/ij_debug_hook.patch"; \
+		echo "Applied ij_debug_hook.patch to $(FIRM_DIR)"; \
+	fi
+
 clean:
 	rm -f $(TARGET) $(WIN_TARGET)

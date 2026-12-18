@@ -1,0 +1,41 @@
+--- a/IchigoJam_BASIC/basic.h
++++ b/IchigoJam_BASIC/basic.h
+@@ -466,6 +466,9 @@
+ #endif
+ 
+ // ret: 0 stop or err, 1 execute, 2 edit, 4 continue(ifdef IJB_DONT_LOOP), 5 input(ifdef IJB_DONT_LOOP)
++#ifdef IJ_DEBUG_HOOK
++static int ij_debug_hook(void);
++#endif
+ 
+ int basic_execute(char* commandline) {
+ #ifdef IJB_DONT_LOOP
+@@ -507,6 +510,12 @@
+ 			break;
+ 		}
+ 
++#ifdef IJ_DEBUG_HOOK
++		if (ij_debug_hook()) {
++			_g.err = ERR_BREAK;
++			break;
++		}
++#endif
++
+ 		Token token; Token_get(token);
+ 		/*
+ 		put_chr('*');
+--- a/IchigoJam_BASIC/screen.h
++++ b/IchigoJam_BASIC/screen.h
+@@ -724,6 +724,12 @@
+ 			p ^= 1 << n;
+ 		}
+ 		*pp = p;
++#ifdef IJ_DEBUG_HOOK
++		{
++			extern void ij_uart_vram_poke(int cx, int cy, unsigned char ch);
++			ij_uart_vram_poke(x >> 1, y >> 1, (unsigned char)p);
++		}
++#endif
+ 	}
+ 	return 0;
+ }

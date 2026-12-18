@@ -4,6 +4,13 @@
 
 内蔵エンジン（`IJUtilities_App` / `IJUtilities_App.exe`）のソースラッパーは本リポジトリの `ijutilities_app_src/` に含まれています。ビルド時は `IJUtilities` と**同じ親ディレクトリ（隣接フォルダ）**に公式の [IchigoJam/ichigojam-firm](https://github.com/IchigoJam/ichigojam-firm)（フォルダ名 `ichigojam-firm` または `ichigojam-firm-main`）を配置してください。
 
+公式 `ichigojam-firm` を新しく取得した場合は、ステップ実行・ブレークポイント等のデバッガ機能を有効にするため、最初に一度だけ以下を実行してパッチを適用してください：
+
+```sh
+cd ijutilities_app_src
+make patch
+```
+
 ```text
 親ディレクトリ/
 ├── IJUtilities/

@@ -33,7 +33,8 @@
 
 ## ソースからのビルド
 
-1. 組み込みエンジン（`IJUtilities_App` / `IJUtilities_App.exe`）をソースからビルドする場合は、`IJUtilities` フォルダと**同じ親ディレクトリ（隣接フォルダ）**に公式の [IchigoJam/ichigojam-firm](https://github.com/IchigoJam/ichigojam-firm)（`ichigojam-firm` または `ichigojam-firm-main`）を配置し、`ijutilities_app_src/` 内で `make` を実行します。
+1. 組み込みエンジン（`IJUtilities_App` / `IJUtilities_App.exe`）をソースからビルドする場合は、`IJUtilities` フォルダと**同じ親ディレクトリ（隣接フォルダ）**に公式の [IchigoJam/ichigojam-firm](https://github.com/IchigoJam/ichigojam-firm)（`ichigojam-firm` または `ichigojam-firm-main`）を配置し、`ijutilities_app_src/` 内で `make patch && make` を実行します。
+   - `make patch` で、ステップ実行・ブレークポイント用の最小フック（`ijutilities_app_src/patches/ij_debug_hook.patch`）が公式ソースへ適用されます。
 2. Xojo で `IJUtilities2020ARM.xojo_project` を開き、対象プラットフォーム（macOS / Windows / Linux）を選択してビルドします。
 3. 配布パッケージ（`.dmg` / Windows インストーラー等）の作成手順は [dist/README_Build.md](dist/README_Build.md) を参照してください。
 
